@@ -1,6 +1,6 @@
 {
   "name": "roblox-verify-bot",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
@@ -9,6 +9,6 @@
     "axios": "^1.7.7",
     "discord.js": "^14.16.3",
     "express": "^4.21.1",
-    "mongoose": "^8.8.0"
+    "@supabase/supabase-js": "^2.45.0"
   }
 }
